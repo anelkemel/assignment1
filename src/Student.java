@@ -41,4 +41,21 @@ public class Student {
     public void setCredits(int credits) {
         this.credits = credits;
     }
+    public void addCredits(int c){
+        credits=credits+c;
+    }
+    public void updateGPA(double newGPA){
+        setGpa(newGPA);
+    }
+    public boolean isHonors(){
+        if (gpa>=3.5){
+            return true;
+        }
+        return false;
+    }
+    @Override
+    public String toString(){
+        return "Student: " + name + "ID: " + id + "Major: " + major + "GPA: " + String.format("%.2f", gpa) + "Credits: " + credits;
+    }
+
 }
