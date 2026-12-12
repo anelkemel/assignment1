@@ -55,7 +55,7 @@ public class Student {
     }
     @Override
     public String toString(){
-        return "Student: " + name + "ID: " + id + "Major: " + major + "GPA: " + String.format("%.2f", gpa) + "Credits: " + credits;
+        return "Student: " + name + " ID: " + id + " Major: " + major + " GPA: " + String.format("%.2f", gpa) + " Credits: " + credits;
     }
 
 }

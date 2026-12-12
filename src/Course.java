@@ -38,7 +38,7 @@ public class Course {
     }
     @Override
     public String toString(){
-        String result = "Course: " + courseName + "Instructor: " + instructor+"\n";
+        String result = "Course: " + courseName +"\n"+ "Instructor: " + instructor+"\n";
         for (int i = 0; i < students.length; i++) {
             if (students[i] != null) {
                 result += "  " + (i + 1) + ". " + students[i].getName() + "\n";
