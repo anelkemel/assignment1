@@ -32,5 +32,6 @@ public class Main {
         System.out.print(course);
         System.out.println("Average GPA: " + String.format("%.2f", course.courseAverageGPA()));
         System.out.println("Highest credit student: " + course.highestCreditStudent().getName());
+        System.out.println("Highest GPA student: " + course.highestGPA().getName());
     }
 }

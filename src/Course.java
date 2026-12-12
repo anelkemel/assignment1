@@ -24,6 +24,18 @@ public class Course {
         }
         return sum/count;
     }
+    public Student highestGPA(){
+        Student best= null;
+        for (int i=0; i<students.length;i++){
+            if(students[i]==null){
+                continue;
+            }
+            if (best==null || students[i].getGpa()>best.getGpa()){
+                best=students[i];
+            }
+        }
+        return best;
+    }
     public Student highestCreditStudent(){
         Student best= null;
         for (int i=0; i<students.length;i++){
