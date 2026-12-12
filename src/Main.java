@@ -32,6 +32,37 @@ public class Main {
         System.out.print(course);
         System.out.println("Average GPA: " + String.format("%.2f", course.courseAverageGPA()));
         System.out.println("Highest credit student: " + course.highestCreditStudent().getName());
-        System.out.println("Highest GPA student: " + course.highestGPA().getName());
+        System.out.println("\nArray processing");
+        System.out.println("Top student: " + getTopStudent(students).getName());
+        System.out.println("Honors students: " + countHonors(students));
+        System.out.println("Total credits: " + totalCredits(students));
+    }
+
+    static Student getTopStudent(Student[] arr) {
+        Student top = arr[0];
+        for (int i = 1; i < arr.length; i++) {
+            if (arr[i].getGpa() > top.getGpa()) {
+                top = arr[i];
+            }
+        }
+        return top;
+    }
+
+    static int countHonors(Student[] arr) {
+        int count = 0;
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i].isHonors()) {
+                count++;
+            }
+        }
+        return count;
+    }
+
+    static int totalCredits(Student[] arr) {
+        int total = 0;
+        for (int i = 0; i < arr.length; i++) {
+            total += arr[i].getCredits();
+        }
+        return total;
     }
 }
