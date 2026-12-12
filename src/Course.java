@@ -10,5 +10,31 @@ public class Course {
     public void addStudent(Student s, int index){
         students[index]=s;
     }
+    public double courseAverageGPA(){
+        double sum=0;
+        int count=0;
+        for (int i=0; i<students.length; i++){
+            if(students[i]!=null){
+                sum+=students[i].getGpa();
+                count++;
+            }
+        }
+        if (count==0){
+            return 0.0;
+        }
+        return sum/count;
+    }
+    public Student highestCreditStudent(){
+        Student best= null;
+        for (int i=0; i<students.length;i++){
+            if(students[i]==null){
+                continue;
+            }
+            if (best==null || students[i].getCredits()>best.getCredits()){
+                best=students[i];
+            }
+        }
+        return best;
+    }
 
 }
